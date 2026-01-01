@@ -1,0 +1,41 @@
+# OS basics
+.DS_Store
+.Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Spring Boot
+help.md
+
+# Logs
+logs/
+*.log
+
+# Node.js
+**/node_modules/
+**/dist/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Vite
+**/dist
+**/.env.local
+**/.env.*.local
+
+# Redis
+dump.rdb
